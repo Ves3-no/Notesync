@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notater</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="shortcut icon" href="/2cc60577-c7a3-4750-8202-4113bdb7191a.png" type="image/x-icon">
+</head>
+<body>
+    <div id="PopUps">
+        <div id="forsteGangPopUp"> 
+            <img src="" alt="">
+            <h1>Velkommen Til NoteSync</h1>
+            <h3>Beta 2</h3>
+            
+            <p>Dette netsdetet er laget som et skoleprojekt med JS, HTML og CSS. Her kan du skrive og lagre notater som du vil, du kan også redigere notatene dine. Alle notatene lagres lokalt i din nettleser med noe som heter local storage, så alt er helt privat. om du vil resette alt du har lagret så kan du trykke på i ikonet i hjørne med en ring rundt og så gå inn på informasjonskapsler og data fra nettstedet, og slette alt der inne.</p>
+            <p>!!!Dette er en Beta versjon og Dataene dine kan gå tapt ved nye opptateringer!!!</p>
+            <button id="LukkForsteGangPopUp" onclick="LukkForsteGangPopUp_()">Ok</button>
+        </div>
+        <div id="SlettPopUp">
+            <h2>Er du sikker på at du vil slette dette notatet?</h2>
+            <div id="SlettKnappHolder">
+            <button onclick="slettnotat()" id="sletttt____">Slett</button>
+            <button onclick="Slett_Avbryt()" id="aavbryttt">Avbryt</button>
+            </div>
+        </div>
+    </div>
+    <div id="Hoved">
+        <nav>
+            <div id="logo_navn">
+                <img src="/2cc60577-c7a3-4750-8202-4113bdb7191a.png" alt="Logo">
+                
+                
+            </div>
+            <div id="Nytt_Notat_Holder">
+                <button onclick="Nytt_Notat()" id="NyttNotat">Nytt Notat</button>
+            </div>
+            <div id="Notat_Liste_Holder">
+                <H3 id="ListeOverskrift">Notater:</H3>
+                <li id="Notat_Liste">
+                    
+                </li>
+            </div>
+        </nav>
+        <main>
+
+            <div id="Notat_Viser">
+                <div id="Nynotat">
+                    <textarea type="text" id="Tittel" placeholder="Tittel" rows="1" cols="1000"></textarea>
+                    <input type="date" id="Dato" placeholder="Dato">
+                    <textarea type="text" id="Innhold" placeholder="Ditt Notat her..." rows="100" cols="1000"></textarea>
+                   <!-- <input type="image" src="Bilde" alt="Bilde" id="LastOppBilde"> -->
+                </div>
+                <div id="Notat">
+                    <h2 id="Notat_Tittel"></h2>
+                    <h4 id="Notat_Dato"></h4> 
+                    <p id="Notat_Innhold"></p>
+                </div>
+            </div>
+            <div id="Verktøylinje">
+                <button onclick="Slett_()" id="Slett_Knapp">Slett</button>
+                <button onclick="Rediger_()" id="Rediger">Rediger</button>
+                <button onclick="Lagre_()" id="Lagre_Knapp">Lagre</button>
+                <button onclick="Lagre_Rediger()" id="Lagre_Knapp_Rediger">Lagre</button>
+            </div>
+        </main>
+    </div>
+    
+</body>
+</html>
